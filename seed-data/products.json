@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Vezeték nélküli egér",
+    "price": 6990,
+    "stock": 25,
+    "category": "Perifériák",
+    "description": "Ergonomikus kialakítású optikai egér USB vevővel."
+  },
+  {
+    "name": "Mechanikus billentyűzet",
+    "price": 24990,
+    "stock": 12,
+    "category": "Perifériák",
+    "description": "Háttérvilágítással ellátott mechanikus gamer billentyűzet."
+  },
+  {
+    "name": "27 colos IPS Monitor",
+    "price": 79990,
+    "stock": 8,
+    "category": "Monitorok",
+    "description": "Full HD felbontású, 144Hz-es képfrissítésű monitor."
+  },
+  {
+    "name": "24 colos Irodai Monitor",
+    "price": 45990,
+    "stock": 15,
+    "category": "Monitorok",
+    "description": "Szemkímélő technológiával ellátott munkaállomás monitor."
+  },
+  {
+    "name": "USB-C Dokkoló állomás",
+    "price": 18500,
+    "stock": 20,
+    "category": "Kiegészítők",
+    "description": "Többportos elosztó HDMI, USB 3.0 és SD kártyaolvasóval."
+  },
+  {
+    "name": "Laptop hűtőpad",
+    "price": 8490,
+    "stock": 30,
+    "category": "Kiegészítők",
+    "description": "Csendes ventilátorokkal szerelt állítható magasságú hűtő."
+  },
+  {
+    "name": "1TB NVMe SSD",
+    "price": 29990,
+    "stock": 18,
+    "category": "Tárolók",
+    "description": "Nagy sebességű M.2 PCIe 4.0 belső meghajtó."
+  },
+  {
+    "name": "2TB Külső merevlemez",
+    "price": 26900,
+    "stock": 14,
+    "category": "Tárolók",
+    "description": "Hordozható USB 3.2 külső adattároló biztonsági mentésekhez."
+  },
+  {
+    "name": "Zajszűrős fejhallgató",
+    "price": 34990,
+    "stock": 10,
+    "category": "Audió",
+    "description": "Bluetooth kapcsolattal rendelkező kényelmes fejhallgató."
+  },
+  {
+    "name": "Webkamera Full HD",
+    "price": 14990,
+    "stock": 22,
+    "category": "Perifériák",
+    "description": "Beépített mikrofonnal rendelkező kamera online megbeszélésekhez."
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Szabó Eszter",
+    "email": "szabo.eszter@gmail.com",
+    "phone": "+36301112233",
+    "city": "Budapest",
+    "address": "Váci út 45."
+  },
+  {
+    "name": "Tóth Gábor",
+    "email": "toth.gabor@gmail.com",
+    "phone": "+36202223344",
+    "city": "Debrecen",
+    "address": "Piac utca 12."
+  },
+  {
+    "name": "Horváth Zsófia",
+    "email": "horvath.zsofia@gmail.com",
+    "phone": "+36703334455",
+    "city": "Szeged",
+    "address": "Kárász utca 8."
+  },
+  {
+    "name": "Varga Bence",
+    "email": "varga.bence@gmail.com",
+    "phone": "+36304445566",
+    "city": "Pécs",
+    "address": "Király utca 21."
+  },
+  {
+    "name": "Kiss Dóra",
+    "email": "kiss.dora@gmail.com",
+    "phone": "+36205556677",
+    "city": "Győr",
+    "address": "Baross Gábor út 15."
+  },
+  {
+    "name": "Molnár Ádám",
+    "email": "molnar.adam@gmail.com",
+    "phone": "+36706667788",
+    "city": "Miskolc",
+    "address": "Széchenyi István út 30."
+  },
+  {
+    "name": "Németh Réka",
+    "email": "nemeth.reka@gmail.com",
+    "phone": "+36307778899",
+    "city": "Baja",
+    "address": "Szentháromság tér 4."
+  },
+  {
+    "name": "Farkas Tamás",
+    "email": "farkas.tamas@gmail.com",
+    "phone": "+36208889900",
+    "city": "Székesfehérvár",
+    "address": "Fő utca 10."
+  }
+]
